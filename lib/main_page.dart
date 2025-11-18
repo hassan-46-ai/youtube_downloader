@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:youtube_downloader/home_page.dart';
 
 class MainPage extends StatefulWidget {
   const MainPage({Key? key}) : super(key: key);
@@ -9,7 +10,7 @@ class MainPage extends StatefulWidget {
 
 class _MainPageState extends State<MainPage> {
   final _screens = [
-    const Scaffold(body: Center(child: Text('home'))),
+    const HomePage(),
     const Scaffold(body: Center(child: Text('explore'))),
     const Scaffold(body: Center(child: Text('add'))),
     const Scaffold(body: Center(child: Text('sub'))),
