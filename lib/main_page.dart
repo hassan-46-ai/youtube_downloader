@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:youtube_downloader/data.dart';
 import 'package:youtube_downloader/home_page.dart';
-
+final selectedVideoProvider=StateProvider<Video?> ((ref)=>null);
 class MainPage extends StatefulWidget {
   const MainPage({Key? key}) : super(key: key);
 

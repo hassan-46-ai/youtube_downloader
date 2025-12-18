@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-class CustomSliverAppBar extends StatelessWidget
-{
-  const CustomSliverAppBar ({Key? key}):super(key:key);
+
+class CustomSliverAppBar extends StatelessWidget {
+  const CustomSliverAppBar({Key? key}) : super(key: key);
   @override
-  Widget build(BuildContext context)
-  {
-    return(SliverAppBar(
+  Widget build(BuildContext context) {
+    return (SliverAppBar(
+      floating: true,
       leadingWidth: 50,
       leading: Padding(
         padding: const EdgeInsets.all(4.0),
@@ -22,7 +22,7 @@ class CustomSliverAppBar extends StatelessWidget
         IconButton(onPressed: () {}, icon: const Icon(Icons.search)),
         IconButton(
           onPressed: () {},
-          icon:  const CircleAvatar(
+          icon: const CircleAvatar(
             foregroundImage: NetworkImage(
               'https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png',
             ),
@@ -30,7 +30,5 @@ class CustomSliverAppBar extends StatelessWidget
         ),
       ],
     ));
-
   }
-
 }
