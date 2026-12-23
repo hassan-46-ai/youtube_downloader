@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
-
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:youtube_downloader/data.dart';
+import 'package:youtube_downloader/download_screen.dart';
+import 'package:youtube_downloader/home_page.dart';
+final selectedVideoProvider=StateProvider<Video?> ((ref)=>null);
 class MainPage extends StatefulWidget {
   const MainPage({Key? key}) : super(key: key);
 
@@ -9,9 +13,9 @@ class MainPage extends StatefulWidget {
 
 class _MainPageState extends State<MainPage> {
   final _screens = [
-    const Scaffold(body: Center(child: Text('home'))),
+    const HomePage(),
     const Scaffold(body: Center(child: Text('explore'))),
-    const Scaffold(body: Center(child: Text('add'))),
+     DownloadScreen(),
     const Scaffold(body: Center(child: Text('sub'))),
     const Scaffold(body: Center(child: Text('library'))),
   ];
