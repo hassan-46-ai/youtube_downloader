@@ -26,7 +26,7 @@ flutter:
   uses-material-design: true
 
 flutter_native_splash:
-  color: "#7C4DFF"
-  color_dark: "#7C4DFF"
+  color: "#0A1220"
+  color_dark: "#0A1220"
   android_12:
-    color: "#7C4DFF"
+    color: "#0A1220"
